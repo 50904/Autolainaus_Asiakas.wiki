@@ -1,0 +1,4 @@
+Asennusohjelman rakentaminen
+Sovelluksen asentaminen tapahtuu NSIS-ohjelman avulla. Repositoriossa on template.nsi-skripti, joka sisältää tarvittavat tiedot varsinaisen asennusskriptin rakentamiseen. Varsinainen asennusskripti on administative.nsi. Asiakasohjelman repositoriossa on vastaava asennuskriptit.
+
+Asennusskriptit käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemalla Compile NSI scripts. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositorion dist\administrative-hakemiston sisällön ja tekemällä siitä zip-pakatun tiedoston ja käyttämällä NSIS-ohjelman toimintoa Installer based on.ZIP file.
